@@ -1,2 +1,7 @@
 # karentravel-snapshot
-Static text snapshot of karentravel.ir public pages or analysis (site is unreachable from outside Iran)
+
+نسخه متنی ثابت از صفحه‌های عمومی https://karentravel.ir (گرفته‌شده ۱۰ آذر ۱۴۰۵ / 2026-12-01) برای تحلیل سایت با ابزارهایی که از خارج ایران به سایت دسترسی ندارند.
+
+نسخه قابل‌مشاهده: https://mehdikazemi9287-byte.github.io/karentravel-snapshot/
+
+این فقط کپی صفحه‌های عمومی است (بدون کد یا اطلاعات داخلی). صفحه noindex است تا با سایت اصلی محتوای تکراری نسازد.
